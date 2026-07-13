@@ -1,23 +1,9 @@
 """
-tools/git_manager.py
-=====================
-Git Manager - Wraps GitPython to provide safe version control for the portfolio.
-
 Safety rules hardcoded into this module:
   ✅ NEVER push automatically — always ask for confirmation first
   ✅ Always check for uncommitted changes before any operation
   ✅ Create descriptive, meaningful commit messages
   ✅ Work on named feature branches, not directly on main/master
-
-Usage:
-    git = GitManager("/path/to/portfolio")
-    status = git.check_status()
-    git.create_branch("portfolio-agent/update-about-section")
-    git.add_changes(["index.html"])
-    git.commit_changes("feat: improve about section with AI assistance")
-    # git.push_changes()  ← only when the user explicitly requests it
-
-Author: Portfolio AI Agent
 """
 
 import logging
