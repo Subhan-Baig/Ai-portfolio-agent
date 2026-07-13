@@ -172,7 +172,7 @@ You'll see the welcome banner and a status line showing whether AI and Git are c
 ```
 ╔══════════════════════════════════════════════╗
 ║     🤖  Portfolio AI Agent  v1.0             ║
-║     Powered by Google Gemini                 ║
+║                                              ║
 ╚══════════════════════════════════════════════╝
 
   Welcome back! Last action: analysis on 2025-01-15
