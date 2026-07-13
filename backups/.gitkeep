@@ -1,0 +1,3 @@
+# This file exists so Git tracks the backups/ directory.
+# Backup sessions are excluded via .gitignore.
+# The agent creates timestamped subdirectories here before editing your portfolio.
